@@ -3,6 +3,8 @@ background = #fcfcfc
 foreground = #181825
 cursor-color = #181825
 
+font-size = 16
+
 # ANSI Colors
 palette = 0=#e6e8ef
 palette = 1=#d20f39
